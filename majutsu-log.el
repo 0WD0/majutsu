@@ -985,7 +985,8 @@ minibuffer for editing.  Empty input clears the filter."
    ["Paths"
     (majutsu-log:--)]
    ["Actions"
-    ("g" "buffer" majutsu-log-transient)
+    ("g" "buffer" majutsu-log-transient
+     :class majutsu-transient-default-action-suffix)
     ("s" "buffer and set workspace session" transient-set-and-exit)
     ("w" "Save defaults..." majutsu-transient-defaults-menu)
     ("0" "Reset options" majutsu-log-transient-reset :transient t)]]
