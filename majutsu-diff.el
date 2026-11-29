@@ -2231,7 +2231,8 @@ fall back to the default diff arguments, as the interactive command does."
     (majutsu-diff:-w)
     (majutsu-diff:-b)]
    ["Actions"
-    ("d" "Execute" majutsu-diff-dwim)
+    ("d" "Execute" majutsu-diff-dwim
+     :class majutsu-transient-default-action-suffix)
     ("s" "Set workspace session" transient-set-and-exit)
     ("w" "Save defaults..." majutsu-transient-defaults-menu)]]
   (interactive)

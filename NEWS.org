@@ -9,6 +9,12 @@
   The Conflicts section resolves conflicts with any number
   of sides.  The other Ediff commands stay.
 
+** Changed
+
+- Diff, Ediff, and log transients run on ~RET~ ::
+  Their primary actions use the shared default action key alongside
+  the existing ~d~, ~e~, and ~g~ bindings.
+
 * [0.7.0] - 2026-11-17
 
 ** Breaking changes
