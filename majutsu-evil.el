@@ -25,8 +25,8 @@
 (declare-function majutsu-op-log-restore-at-point "majutsu-op" ())
 (declare-function majutsu-op-log-revert-at-point "majutsu-op" ())
 (declare-function majutsu-op-transient "majutsu-op" ())
-(declare-function turn-off-evil-snipe-mode "evil-snipe" ())
-(declare-function turn-off-evil-snipe-override-mode "evil-snipe" ())
+(declare-function evil-snipe-turn-off-mode "evil-snipe" ())
+(declare-function evil-snipe-turn-off-override-mode "evil-snipe" ())
 (declare-function evil-normalize-keymaps "evil-core" (&optional state))
 (declare-function evil-insert-state "evil-states" (&optional count vcount skip-hook))
 
@@ -337,8 +337,8 @@ Safe to call multiple times.  Set
   (majutsu-evil-setup))
 
 (with-eval-after-load 'evil-snipe
-  (add-hook 'majutsu-mode-hook #'turn-off-evil-snipe-mode)
-  (add-hook 'majutsu-mode-hook #'turn-off-evil-snipe-override-mode))
+  (add-hook 'majutsu-mode-hook #'evil-snipe-turn-off-mode)
+  (add-hook 'majutsu-mode-hook #'evil-snipe-turn-off-override-mode))
 
 ;;; _
 (provide 'majutsu-evil)
